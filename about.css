@@ -1,0 +1,201 @@
+*{
+    padding: 0%;
+    margin:0%;
+    box-sizing: border-box;
+}
+/*----navbar css */
+nav{
+    background-color: black;
+    color:white;
+    padding: 0px 100px;
+}
+.country li{
+    margin: 0px 10px;
+}
+
+.styled-select{
+    padding: 5px 10px;
+    width: 100%;
+    border-radius: 50px;
+}
+.container-section{
+    padding: 0px 200px;
+    background-color: black;
+    color: white;
+     position:sticky;
+     z-index: 1000;
+     top:0%;
+     left: 0%;
+     right: 0%;
+    width: 100%;
+    
+}
+.container-section1{
+    padding: 40px 200px !important;
+    color: black;
+    
+}
+
+.cont{
+    background-color: black;
+    padding: 0px 100px;
+}
+@media (max-width:800px){
+    .container-section{
+        padding: 0px 20px;
+    }
+    .container-section1{
+        padding: 0px 20px !important;
+    }
+}
+
+.navbar{
+    padding-left:0px !important;
+    padding-right:0px !important;
+    background-color: black !important;
+}
+.user{
+   border:1px solid black;
+   padding:10px 25px;
+   color: black;
+   border-radius: 50px;
+
+}
+.user1{
+    border:1px solid white;
+    color: white;
+    padding: 10px 12px;
+    border-radius: 50px;
+}
+.user1 i{
+    font-size: 15px;
+}
+.user{
+    background-color: transparent;
+    border: 1px solid white;
+}
+.user span{
+    color: white;
+}
+.user i{
+    color: white;
+    margin-right: 8px;
+}
+.drop-1{
+    width: 100vw;
+    height: 50vh;
+    overflow-y: scroll;
+    transform: translate(-25.3% ,0%);
+    color: white;
+    background-color: black;
+}
+.drop-1::-webkit-scrollbar{
+    display: none;
+}
+
+.nav-item:hover{
+  .dropdown-menu{
+    display: block;
+  }
+  a{
+    border-bottom: 2px solid white;
+    
+  }
+  .nav-link i{
+    transform: rotate(180deg);
+  }
+}
+.box{
+    padding: 50px 0px;
+}
+.dropdown-menu-2{
+    position:absolute;
+    width: 40vh;
+    transform: translate(3%,5%);
+    background-color: black;
+    color: white;
+}
+.dropdown-menu-3{
+    position:absolute;
+    width: 30vh;
+    transform: translate(3%,5%);
+    background-color: black;
+    color: white;
+}
+.coll{
+    position: absolute;
+    width: 100vw;
+    height: 60vh;
+    left: 0;
+    background-color: black;
+    transform: translate(-40.5%,4%);
+    overflow-x: scroll;
+}
+.coll::-webkit-scrollbar{
+    display: none;
+}
+.card1 img{
+    border-radius: 15px;
+}
+.navbar-toggler-icon i{
+    color:white;
+}
+.container-fluid{
+    padding: 0 !important;
+}
+.main{
+    background-image: url('home-bg.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.anc{
+    background-color: black;
+    border-radius: 50px;
+    border: 2px solid white;
+    padding: 12px;
+}
+.head{
+    word-spacing: 8px;
+    font-size: 50px;
+}
+.bg-back{
+    display: none;
+}
+.bg-hvr{
+    display: block;
+}
+.vision{
+    color: black;
+}
+.cosmic{
+    font-size: 40px;
+}
+.themed{
+    color:black;
+}
+.themed h2{
+    font-size: 50px;
+    word-spacing: 10px;
+    font-weight: 400;
+}
+.card1 .p{
+     font-size: 20px;
+     font-weight: 400;
+}
+.card1{
+    border:1px solid black;
+}
+.footer{
+    background-color:black;
+}
+.footer-container{
+    padding: 20px 100px;
+}
+@media (max-width:1000px){
+    .footer-container{
+    padding: 20px 20px;
+}
+}
+.paycard img{
+    width: 7%;
+}

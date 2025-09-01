@@ -1,0 +1,236 @@
+*{
+    padding: 0%;
+    margin:0%;
+    box-sizing: border-box;
+}
+
+/*----navbar css */
+nav{
+    background-color: black;
+    color:white;
+    padding: 0px 100px;
+}
+.country li{
+    margin: 0px 10px;
+}
+
+.styled-select{
+    padding: 5px 10px;
+    width: 100%;
+    border-radius: 50px;
+}
+.container-section{
+    padding: 0px 100px;
+    background-color: black;
+    color: white;
+     position:sticky;
+     z-index: 1000;
+     top:0%;
+     left: 0%;
+     right: 0%;
+    width: 100%;
+}
+.container-section1{
+    padding: 50px 100px;
+    color: white;
+}
+@media (max-width:700px){
+    .container-section{
+        padding: 0px 20px;
+    }
+    .container-section1{
+        padding: 20px 20px;
+    }
+}
+.cont{
+    padding: 0px 100px;
+}
+.navbar{
+    padding-left:0px !important;
+    padding-right:0px !important;
+    background-color: black !important;
+}
+.user{
+   border:1px solid black;
+   padding:10px 25px;
+   color: black;
+   border-radius: 50px;
+
+}
+.user1{
+    border:1px solid white;
+    color: white;
+    padding: 10px 12px;
+    border-radius: 50px;
+}
+.user1 i{
+    font-size: 15px;
+}
+.user{
+    background-color: transparent;
+    border: 1px solid white;
+}
+.user span{
+    color: white;
+}
+.user i{
+    color: white;
+    margin-right: 8px;
+}
+.drop-1{
+    width: 100vw;
+    height: 50vh;
+    overflow-y: scroll;
+    transform: translate(-19.3% ,0%);
+    color: white;
+    background-color: black;
+}
+.drop-1::-webkit-scrollbar{
+    display: none;
+}
+
+.nav-item:hover{
+  .dropdown-menu{
+    display: block;
+  }
+  a{
+    border-bottom: 2px solid white;
+    
+  }
+  .nav-link i{
+    transform: rotate(180deg);
+  }
+}
+.box{
+    padding: 50px 0px;
+}
+.dropdown-menu-2{
+    position:absolute;
+    width: 40vh;
+    transform: translate(3%,5%);
+    background-color: black;
+    color: white;
+}
+.dropdown-menu-3{
+    position:absolute;
+    width: 30vh;
+    transform: translate(3%,5%);
+    background-color: black;
+    color: white;
+}
+.coll{
+    position: absolute;
+    width: 100vw;
+    height: 60vh;
+    left: 0;
+    background-color: black;
+    transform: translate(-34.3%,3%);
+    overflow-x: scroll;
+}
+.coll::-webkit-scrollbar{
+    display: none;
+}
+.card1 img{
+    border-radius: 15px;
+}
+.navbar-toggler-icon i{
+    color:white;
+}
+.container-fluid{
+    padding: 0 !important;
+}
+.read {
+    border:  1px solid white;
+    padding: 9px;
+    border-radius: 50px;
+    text-align: center;
+    margin-right: 4px;
+}
+.new{
+    border: 1px solid white;
+    background-color: white;
+    color: black;
+    padding: 5px 25px;
+    border-radius: 50px;
+}
+.blog{
+    background-image: url('blog-banner.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.art{
+    color: black;
+}
+.bella{
+    font-size: 18px;
+}
+.article-card img{
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+    height: 250px;
+}
+.article-card{
+    border: 1px solid grey;
+    border-radius: 9px;
+}
+.article-card1{
+    border: 1px solid black;
+    border-radius: 9px;
+}
+.read1{
+    border:1px solid black;
+    padding: 5px 13px;
+    border-radius: 50px;
+    color: white;
+    text-align: center;
+    background-color: black;
+}
+.read1:hover{
+    background-color: white;
+    color:black;
+}
+.use{
+    border: 1px solid grey;
+    text-align: center;
+    border-radius: 50px;
+    padding:4px;
+}
+.use i{
+    border: 1px solid grey;
+    border-radius: 50px;
+    font-size: 30px;
+    padding: 5px;
+    color: white;
+    background-color: grey;
+}
+input{
+    margin: 5px 0px;
+    padding: 7px;
+    border-radius: 50px;
+    border: 1px solid grey;
+}
+input::placeholder{
+    color: black;
+}
+button{
+    padding: 7px;
+    margin:5px 0px;
+    border-radius: 50px;
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+}
+.footer{
+    background-color:black;
+}
+.footer-container{
+    padding: 20px 100px;
+}
+@media (max-width:1000px){
+    .footer-container{
+    padding: 20px 20px;
+}
+}
+.paycard img{
+    width: 7%;
+}
